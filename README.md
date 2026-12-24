@@ -1,133 +1,58 @@
-<!-- ============================================================= -->
-<!--  MARIA MEGHA L · PROFILE README                              -->
-<!--  Theme: Premium Black + Crimson                              -->
-<!-- ============================================================= -->
-
+<!-- One monsoon, cut from paper: read it top to bottom. -->
 <a id="top"></a>
 
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090909,55:151515,100:DC2626&height=250&section=header&text=Maria%20Megha%20L&fontSize=60&fontColor=F5F5F5&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Developer%20%C2%B7%20AI%20Engineer%20%C2%B7%20Chennai%2C%20India&descAlignY=58&descSize=16&descColor=B3B3B3" width="100%" alt="Maria Megha L hero banner" />
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=600&size=20&pause=1100&color=EF4444&center=true&vCenter=true&width=920&height=44&lines=Building+Scalable+Full-Stack+and+AI+Products;SDE+Intern+at+Amazon+%C2%B7+DevOps+Intern+at+Zoho;LeetCode+Top+9.72%25+Globally+%C2%B7+700%2B+Solved" alt="Rotating summary" />
-
-<br/><br/>
-
-[![Email](https://img.shields.io/badge/Email-Contact-1F1F1F?style=for-the-badge&logo=gmail&logoColor=EF4444&labelColor=0A0A0A)](mailto:meghalenin2107@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Portfolio-1F1F1F?style=for-the-badge&logo=github&logoColor=EF4444&labelColor=0A0A0A)](https://github.com/Mariamegha)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-1F1F1F?style=for-the-badge&logo=linkedin&logoColor=EF4444&labelColor=0A0A0A)](https://www.linkedin.com/in/maria-megha-l-294a92327/)
-
-<br/><br/>
-
-[![About](https://img.shields.io/badge/About-151515?style=flat-square&logoColor=white&color=151515)](#about)
-[![Experience](https://img.shields.io/badge/Experience-151515?style=flat-square&logoColor=white&color=151515)](#experience)
-[![Projects](https://img.shields.io/badge/Projects-151515?style=flat-square&logoColor=white&color=151515)](#projects)
-[![Skills](https://img.shields.io/badge/Skills-151515?style=flat-square&logoColor=white&color=151515)](#skills)
-[![Connect](https://img.shields.io/badge/Connect-151515?style=flat-square&logoColor=white&color=151515)](#connect)
-
+<picture><source media="(max-width: 1011px)" srcset="./assets/hero-phone.svg"><img src="./assets/hero.svg" align="top" alt="Megha, cut from white paper, hanging in front of a marigold sun. Maria Megha L. Head in the cloud. Hands on the keyboard. Full-stack and AI engineer in Chennai. Interned at Amazon and Zoho."></picture><picture><source media="(max-width: 1011px)" srcset="./assets/work-phone.svg"><img src="./assets/work.svg" align="top" alt="Two tech giants. Two internships. Amazon. Software development engineer intern, May to July 2026. Data services in Java and Scala on AWS, with Spark for the heavy lifting and React for the internal tools. Zoho. DevOps engineer intern, November to December 2025. Python tools for the Site24x7 monitoring agents: better readings, lighter on the servers. Photos of Megha at both offices."></picture><picture><source media="(max-width: 1011px)" srcset="./assets/grants-phone.svg"><img src="./assets/grants.svg" align="top" alt="Funded twice by the Government of India. ₹1 lakh through Statathon, from the Ministry of Statistics (MoSPI), for an AI pipeline that cleans survey data and writes the report. ₹50,000 through CSIC 1.0, from the Ministry of Electronics and IT (MeitY), for an AI engine for digital forensics. Two money plants with gold rupee coins growing in the rain."></picture><picture><source media="(max-width: 1011px)" srcset="./assets/about-phone.svg"><img src="./assets/about.svg" align="top" alt="I like software that helps off the screen. A quieter walk home. A cycle lane that gets fixed. A calmer interview. I study Computer Science at Chennai Institute of Technology. CGPA 8.5. AWS Certified Cloud Practitioner. Full-stack and AI."></picture><picture><source media="(max-width: 1011px)" srcset="./assets/hacks-phone.svg"><img src="./assets/hacks.svg" align="top" alt="Three hackathons, three kites up, flying three gold paper trophies. HackSetu 1.0: First runner-up. Hack-A-Thon 1.0: First runner-up. CSIC 1.0, Cyber Security Innovation Challenge: 4th in India, with a shield and keyhole on its trophy."></picture><picture><source media="(max-width: 1011px)" srcset="./assets/roof-phone.svg"><img src="./assets/roof.svg" align="top" alt="1,150+ problems, one drop at a time. LeetCode 700+, top 10% worldwide. SkillRack 272. CodeChef 180+. Come in. Every room is a project."></picture><a href="https://github.com/Mariamegha/satyalens"><picture><source media="(max-width: 1294px)" srcset="./assets/satyalens-phone.svg"><img src="./assets/satyalens.svg" align="top" alt="SatyaLens. A truth check for viral videos. Building it now. A lens over a shark in a flooded street shows the fin is on a stick."></picture></a><a href="https://github.com/Mariamegha/Urban_Noise_Mapper"><picture><source media="(max-width: 1294px)" srcset="./assets/noise-phone.svg"><img src="./assets/noise.svg" align="top" alt="Urban Noise Mapper. Hears the city and finds you a quieter way. A paper city map with noise rings and a green route around them."></picture></a><a href="https://github.com/SYLESH-1125/KANAKKU"><picture><source media="(max-width: 1011px)" srcset="./assets/kanakku-phone.svg"><img src="./assets/kanakku.svg" align="top" alt="Kanakku. One provable income record for informal workers. A sewing machine stitches a notebook page, a receipt, a phone payment and a chat message into one booklet."></picture></a><a href="https://github.com/Mariamegha/Prepmate_AI"><picture><source media="(max-width: 1294px)" srcset="./assets/prepmate-phone.svg"><img src="./assets/prepmate.svg" align="top" alt="Prepmate AI. Interview practice with a meter for your nerves. A phone in the interviewer&#x27;s chair shows a gauge going from nervous to calm."></picture></a><a href="https://github.com/Mariamegha/Cloud-Cycle"><picture><source media="(max-width: 1294px)" srcset="./assets/cycle-phone.svg"><img src="./assets/cycle.svg" align="top" alt="Cloud-Cycle. A prototype for reporting broken cycle lanes. A red bicycle on a repair stand."></picture></a><picture><source media="(max-width: 1011px)" srcset="./assets/shops-phone.svg"><img src="./assets/shops.svg" align="top" alt="Open all monsoon. Here&#x27;s what I work with. Languages: Python, Java, Scala, C++, C, JavaScript, TypeScript, SQL. Full-stack: React, Next.js, Node.js, FastAPI, Flask. Databases: PostgreSQL, MongoDB, MySQL, SQLite. Cloud and tools: AWS, Spark, Docker, Git, GitHub, Postman. AI and ML: PyTorch, LangGraph, Scikit-learn, OpenCV, RAG."></picture><picture><source media="(max-width: 1011px)" srcset="./assets/street-phone.svg"><img src="./assets/street.svg" align="top" alt="Send me a paper boat. Contact links: email, LinkedIn, GitHub and portfolio."></picture><a href="mailto:meghalenin2107@gmail.com"><picture><source media="(max-width: 1294px)" srcset="./assets/boat-email-phone.svg"><img src="./assets/boat-email.svg" align="top" alt="Email Megha at meghalenin2107@gmail.com"></picture></a><a href="https://www.linkedin.com/in/maria-megha-l-294a92327/"><picture><source media="(max-width: 1294px)" srcset="./assets/boat-linkedin-phone.svg"><img src="./assets/boat-linkedin.svg" align="top" alt="Megha on LinkedIn"></picture></a><a href="https://github.com/Mariamegha?tab=repositories"><picture><source media="(max-width: 1294px)" srcset="./assets/boat-github-phone.svg"><img src="./assets/boat-github.svg" align="top" alt="Megha on GitHub"></picture></a><a href="https://portfolio-megha-blush.vercel.app"><picture><source media="(max-width: 1294px)" srcset="./assets/boat-portfolio-phone.svg"><img src="./assets/boat-portfolio.svg" align="top" alt="Megha&#x27;s portfolio"></picture></a>
 </div>
 
----
+<br/>
 
-<a id="about"></a>
-## About
+<details>
+<summary><b>Prefer plain text?</b></summary>
+<br/>
 
-I am **Maria Megha L**, a Computer Science and Engineering undergraduate at **Chennai Institute of Technology** (CGPA **8.5/10**), focused on building practical and production-ready software.
+## Maria Megha L
 
-I work across full-stack development, AI applications, and cloud-native workflows with strong attention to reliability, performance, and user experience.
+Full-stack and AI engineer in Chennai. Computer Science student at Chennai Institute of Technology, CGPA 8.5. AWS Certified Cloud Practitioner.
 
-### Highlights
-- SDE Internship experience at Amazon (data + web workflow engineering)
-- DevOps Internship experience at Zoho (monitoring and automation)
-- 700+ problems solved on LeetCode with Top 9.72% global standing
-- Built and shipped multiple academic and product-focused projects
+### Internships
 
----
+- **Amazon**, software development engineer intern, May to July 2026. Data services in Java and Scala on AWS, with Spark and React.
+- **Zoho**, DevOps engineer intern, November to December 2025. Python tools for the Site24x7 monitoring agents.
 
-<a id="skills"></a>
-## Skills and Interests
+### Funded by the Government of India
 
-- **Languages:** Python, Java, C++, C, JavaScript, TypeScript, SQL
-- **Full-Stack:** React, Next.js, Node.js, FastAPI, Flask
+- **₹1 lakh** through Statathon, from the Ministry of Statistics (MoSPI): an AI pipeline that cleans survey data and writes the report.
+- **₹50,000** through CSIC 1.0, from the Ministry of Electronics and IT (MeitY): an AI engine for digital forensics.
+
+### Hackathons
+
+- **HackSetu 1.0**: first runner-up
+- **Hack-A-Thon 1.0**: first runner-up
+- **CSIC 1.0**, Cyber Security Innovation Challenge: 4th in India
+
+### Projects
+
+- [SatyaLens](https://github.com/Mariamegha/satyalens): an AI system that will check whether the claim in a video matches its footage. Early days: uploading and media checks work so far.
+- [Urban Noise Mapper](https://github.com/Mariamegha/Urban_Noise_Mapper): live noise heatmaps, sound classification and a prototype quiet-route finder.
+- [Kanakku](https://github.com/SYLESH-1125/KANAKKU): one income record, backed by evidence, for informal workers with no payslip. In English, Tamil and Hindi. Team project.
+- [Prepmate AI](https://github.com/Mariamegha/Prepmate_AI): a mobile app for interview practice, with an Anxiety Meter, STAR scoring and an answer rewriter.
+- [Cloud-Cycle](https://github.com/Mariamegha/Cloud-Cycle): a web app prototype for reporting cycle lane problems and tracking them from pending to fixed. Team project.
+
+### Skills
+
+- **Languages:** Python, Java, Scala, C++, C, JavaScript, TypeScript, SQL
+- **Full-stack:** React, Next.js, Node.js, FastAPI, Flask
+- **AI and ML:** PyTorch, LangGraph, Scikit-learn, OpenCV, RAG
 - **Databases:** PostgreSQL, MongoDB, MySQL, SQLite
-- **Cloud and Tools:** AWS, Git, GitHub, Postman
-- **Focus Areas:** NLP, intelligent automation, backend engineering, system design
+- **Cloud and tools:** AWS, Spark, Docker, Git, GitHub, Postman
 
----
+### Problem solving
 
-<a id="experience"></a>
-## Experience
+LeetCode 700+ (top 10% worldwide), SkillRack 272, CodeChef 180+
 
-<table width="100%">
-<tr>
-<td width="26%" align="center" valign="top">
-<img src="./assets/experience/amazon/amazon-cover.jpg" width="160" height="160" alt="Amazon internship" style="border-radius:50%; object-fit:cover; border:3px solid #DC2626;" />
-</td>
-<td width="74%" valign="top">
+### Contact
 
-**Software Development Engineer Intern - Amazon**  
-`May 2026 - Jul 2026 | Chennai, India`
+[meghalenin2107@gmail.com](mailto:meghalenin2107@gmail.com), [LinkedIn](https://www.linkedin.com/in/maria-megha-l-294a92327/), [GitHub](https://github.com/Mariamegha), [Portfolio](https://portfolio-megha-blush.vercel.app)
 
-Engineered Java/Scala data services and supported AWS workflow improvements, contributing to higher throughput and stronger internal tooling usability.
-
-`Java` `Scala` `AWS` `Apache Spark` `React`
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-<table width="100%">
-<tr>
-<td width="26%" align="center" valign="top">
-<img src="./assets/experience/zoho/zoho-cover.jpg" width="145" height="145" alt="Zoho internship" style="border-radius:50%; object-fit:cover; border:3px solid #DC2626;" />
-</td>
-<td width="74%" valign="top">
-
-**DevOps Engineer Intern - Zoho Corporation**  
-`Nov 2025 - Dec 2025 | Chennai, India`
-
-Built Python executables and optimized Site24x7 agent configurations to improve telemetry quality while reducing system overhead.
-
-`Python` `DevOps` `Site24x7`
-
-</td>
-</tr>
-</table>
-
----
-
-<a id="projects"></a>
-## Featured Projects
-
-- [Cloud-Cycle](https://github.com/Mariamegha/Cloud-Cycle): Designed a civic issue reporting flow that improved capture and tracking of cycling infrastructure problems.
-- [Urban Noise Mapper](https://github.com/Mariamegha/Urban_Noise_Mapper): Built an AI-enabled spatial analysis pipeline that transforms raw noise data into actionable insights.
-- [AI-Driven Prosthetic Hand System](https://github.com/Mariamegha/AI-Driven-Prosthetic-Hand-System): Implemented EMG-based control logic and simulation for faster prototyping and validation.
-- [Prepmate AI](https://github.com/Mariamegha/Prepmate_AI): Delivered an interview preparation app with guided practice and AI-assisted feedback loops.
-
----
-
-## Competitive Programming
-
-- **LeetCode:** Top 9.72% globally, 700+ solved, max rating 1723
-- **CodeChef:** 180+ solved, highest rating 1027
-- **Codeforces:** 570+ solved with consistent contest participation
-- **SkillRack:** 272 solved programs
-
----
-
-<a id="connect"></a>
-## Connect
-
-[![Email](https://img.shields.io/badge/Email-meghalenin2107%40gmail.com-1F1F1F?style=for-the-badge&logo=gmail&logoColor=EF4444&labelColor=0A0A0A)](mailto:meghalenin2107@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Mariamegha-1F1F1F?style=for-the-badge&logo=github&logoColor=EF4444&labelColor=0A0A0A)](https://github.com/Mariamegha)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Maria%20Megha%20L-1F1F1F?style=for-the-badge&logo=linkedin&logoColor=EF4444&labelColor=0A0A0A)](https://www.linkedin.com/in/maria-megha-l-294a92327/)
-
-<br/>
-
-<a href="#top">Back to top</a>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:DC2626,55:151515,100:090909&height=130&section=footer" width="100%" alt="" />
+</details>
